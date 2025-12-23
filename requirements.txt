@@ -1,0 +1,4 @@
+# 简化的依赖列表，兼容Python 3.13
+mysql-connector-python==8.2.0
+customtkinter==5.2.0
+Pillow==9.5.0
